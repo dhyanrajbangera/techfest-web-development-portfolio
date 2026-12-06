@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="A new signal for the next generation. Join Techfest's campus network and bring the future to your college.">
+  <title>Beyond Human — Techfest Campus Network</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+    :root{--bg:#090b12;--panel:#11141f;--panel2:#171b28;--line:rgba(215,226,255,.12);--ink:#f3f5ff;--muted:#9da6bd;--acid:#c8ff43;--violet:#a28aff;--cyan:#7ce9ff;--mono:'DM Mono',monospace;--sans:'Space Grotesk',system-ui,sans-serif;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(var(--max),calc(100% - 48px));margin:auto}.grid-bg{position:fixed;inset:0;pointer-events:none;z-index:-2;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 85%)}.glow{position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(1px)}.glow.one{width:540px;height:540px;background:radial-gradient(circle,rgba(162,138,255,.16),transparent 68%);top:50px;right:-120px}.glow.two{width:420px;height:420px;background:radial-gradient(circle,rgba(200,255,67,.1),transparent 70%);top:750px;left:-180px}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:12px;align-items:center;font-weight:700;letter-spacing:.06em}.brand-mark{width:34px;height:34px;border:1px solid var(--acid);display:grid;place-items:center;color:var(--acid);font:500 12px var(--mono);transform:rotate(45deg)}.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;color:var(--muted);font:10px var(--mono);letter-spacing:.16em;margin-top:3px}.nav{display:flex;align-items:center;gap:32px;font:11px var(--mono);letter-spacing:.06em;color:#bec5d8}.nav a:hover{color:var(--acid)}.nav .nav-cta{color:var(--bg);background:var(--acid);padding:12px 17px;font-weight:500}.nav-cta:hover{background:#dcff8e;color:var(--bg)!important}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
+    .hero{min-height:670px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:20px;padding:55px 0 75px;position:relative}.eyebrow{font:11px var(--mono);text-transform:uppercase;letter-spacing:.18em;color:var(--acid);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:1px;background:var(--acid)}h1{font-size:clamp(52px,7.4vw,100px);line-height:.9;letter-spacing:-.075em;margin:25px 0 24px;font-weight:600;max-width:690px}h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(243,245,255,.72)}.hero-copy{color:var(--muted);font-size:16px;line-height:1.7;max-width:460px}.hero-actions{display:flex;align-items:center;gap:24px;margin-top:32px}.button{display:inline-flex;align-items:center;gap:15px;padding:15px 19px;background:var(--acid);color:#11140d;font:500 12px var(--mono);letter-spacing:.02em;border:0;transition:transform .2s,background .2s}.button:hover{transform:translateY(-3px);background:#ddff94}.button .arrow{font-size:18px;line-height:10px}.text-link{font:11px var(--mono);color:#dce1ef}.text-link span{color:var(--violet);margin-left:6px}.hero-meta{display:flex;gap:32px;margin-top:52px;color:var(--muted);font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}.hero-meta b{display:block;color:var(--ink);font-size:12px;font-weight:400;margin-top:8px;letter-spacing:0}
+    .visual{height:515px;position:relative;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;border:1px solid rgba(200,255,67,.25);border-radius:50%;width:430px;height:430px;transform:rotate(-24deg) scaleY(.44)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(162,138,255,.28);border-radius:50%;inset:26px;transform:rotate(58deg) scaleY(.9)}.orbit:after{inset:55px;transform:rotate(-30deg) scaleY(1.12)}.orbit-dot{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--acid);box-shadow:0 0 18px var(--acid);top:45px;right:98px}.portrait{width:min(390px,85%);aspect-ratio:.78;position:relative;display:grid;place-items:center;filter:drop-shadow(0 30px 65px rgba(0,0,0,.52))}.portrait svg{width:100%;height:100%;overflow:visible}.scanline{position:absolute;top:18%;left:8%;width:84%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),transparent);box-shadow:0 0 16px var(--cyan);opacity:.8}.float-card{position:absolute;background:rgba(17,20,31,.86);backdrop-filter:blur(14px);border:1px solid var(--line);padding:13px 15px;font:10px var(--mono);letter-spacing:.06em;color:var(--muted)}.float-card b{display:block;color:var(--ink);font-size:12px;font-weight:500;margin-bottom:6px}.card-a{left:2%;top:19%}.card-b{right:0;bottom:18%}.card-live{color:var(--acid)}.card-live:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acid);margin-right:8px;box-shadow:0 0 8px var(--acid)}.visual-index{position:absolute;right:6%;top:7%;font:10px var(--mono);color:#586077;writing-mode:vertical-rl;letter-spacing:.2em}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:17px 0;color:#a5acc0;font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}.ticker-inner{display:flex;justify-content:space-around;gap:35px}.ticker i{color:var(--acid);font-style:normal;margin-right:12px}
+    section{scroll-margin-top:36px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:32px}.section-kicker{font:10px var(--mono);letter-spacing:.18em;color:var(--violet);text-transform:uppercase}.section-head h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.06em;line-height:.98;font-weight:500;margin:12px 0 0}.section-note{color:var(--muted);font-size:13px;line-height:1.65;max-width:300px}.mission{padding:115px 0 100px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{min-height:255px;padding:26px;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .25s,border-color .25s}.feature:hover{transform:translateY(-5px);border-color:rgba(200,255,67,.42)}.feature-number{font:10px var(--mono);color:var(--acid)}.feature-icon{margin-top:34px;color:var(--violet);font-size:25px}.feature h3{font-size:20px;letter-spacing:-.04em;margin:13px 0 9px}.feature p{color:var(--muted);font-size:12px;line-height:1.7;max-width:290px;margin:0}.feature:after{content:"";position:absolute;width:120px;height:120px;border:1px solid rgba(162,138,255,.16);border-radius:50%;right:-46px;bottom:-56px;box-shadow:0 0 0 13px rgba(162,138,255,.025),0 0 0 27px rgba(162,138,255,.02)}
+    .signal{padding:30px 0 115px}.signal-panel{border:1px solid var(--line);background:linear-gradient(112deg,#171b28 0%,#11141f 60%,#141526 100%);padding:clamp(28px,6vw,68px);display:grid;grid-template-columns:1fr .8fr;align-items:center;gap:40px;position:relative;overflow:hidden}.signal-panel:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(124,233,255,.15);border-radius:50%;right:2%;top:-55%;box-shadow:0 0 0 36px rgba(124,233,255,.02),0 0 0 72px rgba(124,233,255,.02)}.signal h2{font-size:clamp(34px,5.4vw,62px);line-height:.96;letter-spacing:-.065em;font-weight:500;margin:15px 0}.signal p{color:var(--muted);max-width:440px;font-size:13px;line-height:1.75}.signal-aside{justify-self:end;position:relative;z-index:1;width:min(100%,310px)}.data-row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font:10px var(--mono);letter-spacing:.05em;color:var(--muted)}.data-row strong{font-weight:400;color:var(--ink)}.data-row .ready{color:var(--acid)}
+    .steps{padding:0 0 120px}.step-list{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:80px 1fr 1.1fr 38px;align-items:center;gap:22px;padding:25px 4px;border-bottom:1px solid var(--line)}.step-no{font:11px var(--mono);color:var(--acid)}.step h3{font-size:21px;letter-spacing:-.04em;font-weight:500;margin:0}.step p{color:var(--muted);font-size:12px;line-height:1.6;margin:0;max-width:430px}.step-arrow{color:var(--violet);font-size:20px;text-align:right}
+    .final-cta{padding:80px 0;border-top:1px solid var(--line);text-align:center;position:relative;overflow:hidden}.final-cta .eyebrow{justify-content:center}.final-cta .eyebrow:after{content:"";width:26px;height:1px;background:var(--acid)}.final-cta h2{font-size:clamp(44px,8vw,90px);letter-spacing:-.075em;line-height:.92;margin:20px auto;max-width:800px}.final-cta p{color:var(--muted);font-size:13px;margin:20px auto 28px;max-width:390px;line-height:1.7}.footer{border-top:1px solid var(--line);padding:23px 0;display:flex;justify-content:space-between;align-items:center;color:#6f7890;font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}.footer a{color:#b4bdd2}.footer a:hover{color:var(--acid)}
+    @media(max-width:760px){.shell{width:min(100% - 36px,var(--max))}.topbar{height:70px}.menu{display:block}.nav{display:none;position:absolute;z-index:5;top:69px;left:0;right:0;padding:22px 24px 26px;background:#0d1019;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:20px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{grid-template-columns:1fr;padding:65px 0 40px;min-height:auto}.hero h1{font-size:clamp(58px,14vw,92px)}.hero-copy{font-size:14px}.visual{height:420px;margin-top:4px}.orbit{width:350px;height:350px}.portrait{width:min(320px,80%)}.card-a{left:0;top:14%}.card-b{right:0;bottom:13%}.hero-meta{margin-top:38px;gap:22px}.ticker-inner{justify-content:flex-start;width:max-content;animation:marquee 26s linear infinite}.ticker-inner span{padding-left:20px}@keyframes marquee{to{transform:translateX(-40%)}}.mission{padding:78px 0 70px}.section-head{display:block}.section-note{margin-top:15px}.cards{grid-template-columns:1fr}.feature{min-height:210px}.feature-icon{margin-top:20px}.signal{padding-bottom:80px}.signal-panel{grid-template-columns:1fr;gap:25px}.signal-aside{justify-self:stretch;width:100%}.steps{padding-bottom:80px}.step{grid-template-columns:42px 1fr 22px;gap:12px}.step p{grid-column:2;grid-row:2}.step-arrow{grid-column:3;grid-row:1/3}.footer{gap:16px;flex-wrap:wrap}.visual-index{right:0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div><div class="glow one" aria-hidden="true"></div><div class="glow two" aria-hidden="true"></div>
+  <header class="shell topbar">
+    <a class="brand" href="#top" aria-label="Beyond Human home"><span class="brand-mark"><span>TF</span></span><span>TECHFEST<small>CAMPUS NETWORK / 01</small></span></a>
+    <button class="menu" aria-expanded="false" aria-controls="site-nav">MENU</button>
+    <nav class="nav" id="site-nav" aria-label="Main navigation"><a href="#mission">THE MISSION</a><a href="#signal">THE NETWORK</a><a href="#protocol">HOW IT WORKS</a><a class="nav-cta" href="https://ca.techfest.org/">ENTER THE NETWORK&nbsp; ↗</a></nav>
+  </header>
+  <main id="top">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div>
+        <div class="eyebrow">Techfest / Campus network</div>
+        <h1 id="hero-title">THE FUTURE<br>IS A <span class="outline">TEAM</span><br>SPORT.</h1>
+        <p class="hero-copy">Human instinct. Machine precision. A campus full of people ready to build what comes next. Plug into the Techfest network and bring the signal to your college.</p>
+        <div class="hero-actions"><a class="button" href="https://ca.techfest.org/">JOIN THE NETWORK <span class="arrow">↗</span></a><a class="text-link" href="#mission">EXPLORE THE MISSION <span>↓</span></a></div>
+        <div class="hero-meta"><div>TRANSMISSION<b>OPEN / ALL CAMPUSES</b></div><div>FREQUENCY<b>IDEAS → IMPACT</b></div></div>
+      </div>
+      <div class="visual" aria-label="Original vector illustration of a cybernetic ambassador">
+        <span class="visual-index">SIGNAL 001 / HUMAN INTERFACE</span><div class="orbit" aria-hidden="true"><span class="orbit-dot"></span></div>
+        <div class="portrait">
+          <svg viewBox="0 0 400 520" role="img" aria-labelledby="cyborg-title">
+            <title id="cyborg-title">A luminous cybernetic face looking toward the future</title>
+            <defs>
+              <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1dcff"/><stop offset=".42" stop-color="#a89be3"/><stop offset="1" stop-color="#554e82"/></linearGradient>
+              <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34384a"/><stop offset=".45" stop-color="#171b28"/><stop offset="1" stop-color="#71738b"/></linearGradient>
+              <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7ce9ff"/><stop offset="1" stop-color="#c8ff43"/></linearGradient>
+              <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+            </defs>
+            <ellipse cx="204" cy="485" rx="150" ry="23" fill="#a28aff" opacity=".25" filter="url(#blur)"/>
+            <path d="M83 520c10-86 52-126 119-126s109 40 119 126" fill="#1c2030" stroke="#71738b" stroke-opacity=".45" stroke-width="2"/>
+            <path d="M111 492c17-57 54-82 91-82s74 25 91 82" fill="url(#metal)"/>
+            <path d="M153 386v65l49 37 48-37v-65" fill="url(#skin)"/>
+            <path d="M120 188c0-76 34-126 84-126 55 0 88 47 88 126v84c0 77-47 127-91 127-46 0-81-48-81-126z" fill="url(#skin)"/>
+            <path d="M113 192c-4-104 35-157 104-157 45 0 75 26 87 67 8 27 7 53 3 76l-24-38-8-39c-30 16-79 25-133 21l-17 71z" fill="#242837" stroke="#757a96" stroke-width="2"/>
+            <path d="M112 190l-3 46 24 21v-65z" fill="url(#metal)" stroke="#71738b"/>
+            <path d="M293 179l15 13-3 53-21 15v-61z" fill="url(#metal)" stroke="#71738b"/>
+            <path d="M128 246l15-12 42 4-1 13-42 4z" fill="#1c2030"/><path d="M218 237l39-4 17 13-14 10-42-4z" fill="#1c2030"/>
+            <path d="M144 246h38" stroke="url(#neon)" stroke-width="4" stroke-linecap="round"/><path d="M220 246h40" stroke="url(#neon)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="164" cy="246" r="3" fill="#efffff"/><circle cx="240" cy="246" r="3" fill="#efffff"/>
+            <path d="M199 251l-11 49 19 6" fill="none" stroke="#777299" stroke-width="3" stroke-linecap="round"/>
+            <path d="M172 326c18 13 40 13 58 0" fill="none" stroke="#47435f" stroke-width="3" stroke-linecap="round"/>
+            <path d="M211 77l-2 50 41 8 31 35 9-12-8-57-32-36z" fill="url(#metal)" stroke="#81869e" stroke-opacity=".55"/>
+            <path d="M240 101l40 8 12 41-22-10-16-23-14-1z" fill="#c8ff43" opacity=".9"/>
+            <path d="M285 183l18-8 8 10-18 9z" fill="#7ce9ff"/><path d="M301 205l12-6 3 32-15 8z" fill="#7ce9ff" opacity=".75"/>
+            <path d="M137 352l-17 19 31 49 43-13v-13l-30-11z" fill="url(#metal)" stroke="#777b90" stroke-opacity=".55"/>
+            <path d="M190 403l11 19 12-19" fill="none" stroke="#c8ff43" stroke-width="2"/>
+            <path d="M132 165h41M225 165h42" stroke="#7ce9ff" stroke-opacity=".5" stroke-width="1"/><path d="M131 174h26M245 174h24" stroke="#7ce9ff" stroke-opacity=".32" stroke-width="1"/>
+            <path d="M102 119h27m-13-13v27M300 305h25m-12-12v25" stroke="#c8ff43" stroke-width="1.5" opacity=".8"/>
+            <circle cx="119" cy="119" r="22" fill="none" stroke="#a28aff" stroke-opacity=".45"/><circle cx="311" cy="305" r="20" fill="none" stroke="#7ce9ff" stroke-opacity=".45"/>
+            <path d="M42 453h72M286 79h48M63 292h38" stroke="#a28aff" stroke-opacity=".45"/><circle cx="42" cy="453" r="2" fill="#a28aff"/><circle cx="334" cy="79" r="2" fill="#c8ff43"/>
+          </svg>
+        </div>
+        <div class="scanline" aria-hidden="true"></div><div class="float-card card-a"><b>IDENTITY / 001</b>CAMPUS AMBASSADOR<br><span class="card-live">SIGNAL ACTIVE</span></div><div class="float-card card-b"><b>HUMAN × MACHINE</b>CREATIVITY: UNLOCKED<br>RANGE: YOUR CAMPUS</div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="Ideas build the future"><div class="ticker-inner"><span><i>✳</i>IDEAS INTO ACTION</span><span><i>✳</i>ONE CAMPUS AT A TIME</span><span><i>✳</i>HUMAN × MACHINE</span><span><i>✳</i>BUILD WHAT'S NEXT</span><span><i>✳</i>IDEAS INTO ACTION</span></div></div>
+    <section class="shell mission" id="mission">
+      <div class="section-head"><div><div class="section-kicker">01 / The mission</div><h2>Be the signal<br>on your campus.</h2></div><p class="section-note">A network is only as powerful as the people who bring it to life. You know your campus. We bring the platform. Together, we make the next big thing impossible to miss.</p></div>
+      <div class="cards">
+        <article class="feature"><div class="feature-number">01 — CONNECT</div><div class="feature-icon" aria-hidden="true">⌁</div><h3>Link your community</h3><p>Bring curious minds together and make a place for ambitious ideas to find each other.</p></article>
+        <article class="feature"><div class="feature-number">02 — TRANSMIT</div><div class="feature-icon" aria-hidden="true">◉</div><h3>Make the signal travel</h3><p>Share experiences, competitions and opportunities your campus can actually take part in.</p></article>
+        <article class="feature"><div class="feature-number">03 — BUILD</div><div class="feature-icon" aria-hidden="true">⟡</div><h3>Turn attention into action</h3><p>Help your peers move from watching the future happen to building a part of it.</p></article>
+      </div>
+    </section>
+    <section class="shell signal" id="signal">
+      <div class="signal-panel"><div><div class="section-kicker">02 / The network</div><h2>Not a spectator.<br>A node in the system.</h2><p>Techfest connects students with a world of science, technology and innovation. The campus network carries that energy beyond the event—through people who make discovery feel close, collaborative and real.</p><a class="button" href="https://ca.techfest.org/">FIND YOUR ENTRY POINT <span class="arrow">↗</span></a></div>
+        <div class="signal-aside" aria-label="Network principles"><div class="data-row"><span>YOUR ROLE</span><strong>CAMPUS CONNECTOR</strong></div><div class="data-row"><span>YOUR TERRITORY</span><strong>YOUR COLLEGE</strong></div><div class="data-row"><span>YOUR TOOLKIT</span><strong>IDEAS + COMMUNITY</strong></div><div class="data-row"><span>STATUS</span><strong class="ready">READY TO BUILD&nbsp; ●</strong></div></div>
+      </div>
+    </section>
+    <section class="shell steps" id="protocol">
+      <div class="section-head"><div><div class="section-kicker">03 / The protocol</div><h2>Three steps.<br>One wider orbit.</h2></div><p class="section-note">Bring your curiosity. The rest starts with a single connection.</p></div>
+      <div class="step-list"><article class="step"><div class="step-no">01 / LINK</div><h3>Enter the network</h3><p>Visit the Campus Ambassador portal and find the current program details.</p><div class="step-arrow">↗</div></article><article class="step"><div class="step-no">02 / SYNC</div><h3>Find your people</h3><p>Connect with students, clubs and communities that share a curiosity for what's next.</p><div class="step-arrow">↗</div></article><article class="step"><div class="step-no">03 / DEPLOY</div><h3>Bring ideas to life</h3><p>Share the opportunities and build momentum across your campus.</p><div class="step-arrow">↗</div></article></div>
+    </section>
+    <section class="final-cta"><div class="shell"><div class="eyebrow">Your campus is calling</div><h2>MAKE THE<br>FUTURE <span class="outline">LOCAL.</span></h2><p>Plug into the Techfest campus network and help the next generation of ideas find its people.</p><a class="button" href="https://ca.techfest.org/">ENTER THE NETWORK <span class="arrow">↗</span></a></div></section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#top"><span class="brand-mark"><span>TF</span></span><span>TECHFEST<small>CAMPUS NETWORK / 01</small></span></a><span>HUMAN INSTINCT. MACHINE PRECISION.</span><a href="https://techfest.org/">TECHFEST.ORG ↗</a></footer>
+  <script>
+    const menu = document.querySelector('.menu');
+    const nav = document.querySelector('.nav');
+    menu.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menu.setAttribute('aria-expanded', String(open));
+      menu.textContent = open ? 'CLOSE' : 'MENU';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); menu.textContent = 'MENU';
+    }));
+  </script>
+</body>
+</html>
