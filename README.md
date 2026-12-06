@@ -24,3 +24,14 @@ Capture a 30–45 second screen recording: open the portfolio, show the four car
 ## AWS ShipIt Challenge
 
 The event brief in the portal lists a submission deadline of November 27, 2026. This portfolio is not an AWS project and does not claim completion of that challenge.
+
+## Live preview
+
+Portfolio: https://dhyanrajbangera.github.io/techfest-web-development-portfolio/
+
+- Cyborg: https://dhyanrajbangera.github.io/techfest-web-development-portfolio/cyborg-landing-page/
+- Build in 3D: https://dhyanrajbangera.github.io/techfest-web-development-portfolio/build-in-3d/
+- Parallax: https://dhyanrajbangera.github.io/techfest-web-development-portfolio/interactive-parallax/
+- Ideate: https://dhyanrajbangera.github.io/techfest-web-development-portfolio/ideate-landing-page/
+
+GitHub Pages deployment succeeded on December 6, 2026. Tasks 1 and 4 still need a short demo recording on Google Drive; this source repository and guide are not a recording.
